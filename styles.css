@@ -1,0 +1,51 @@
+/* styles.css */
+
+/* Base styles for the entire page */
+body {
+  font-family: sans-serif;  /* Use a clean, readable font */
+  max-width: 600px;         /* Limit content width for readability */
+  margin: 2rem auto;        /* Center content with vertical spacing */
+  background: url('game.gif') center center fixed; /* a centered gif as a background */
+  background-size: cover;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* Style labels to align neatly */
+label {
+  display: inline-block;    /* Allow setting a fixed width */
+  width: 120px;             /* Uniform label width */
+  margin-top: 0.5rem;       /* Space above each label/input pair */
+}
+
+/* Add spacing above input fields and buttons */
+input,
+button {
+margin-top: 1.5rem;       /* Prevent elements from crowding */
+}
+
+/* Styling for the output container */
+#output {
+  margin-top:2rem;          /* instead of 1.5rem */
+  width: 100%;            /* full width of its container */
+  max-width: 600px;       /* to fit design */
+  min-height: 50px;      /* make it taller so there’s room for text */
+  padding: 1rem;          /* keep that inner spacing */
+  border: 1px solid #ccc; /* same border as before */
+  border-radius: 8px;     /* this rounds the corners */
+  background: #fafafa;    /* my existing bg */
+  box-sizing: border-box; /* ensures padding stays inside the width */
+}
+
+/* Make text/number inputs wider, padded, and with rounded corners */
+input[type="text"],
+input[type="number"] {
+  width: 100%;         /* full container width; I can use px if I want fixed size */
+  max-width: 300px;    /* caps the width so it doesn’t stretch too far */
+  padding: 0.5rem;     /* adds inner space to make it look bigger */
+  border-radius: 8px;  /* rounds the corners */
+  border: 1px solid #ccc; /* match existing border style */
+  box-sizing: border-box; /* ensures padding doesn’t blow out the width */
+}
